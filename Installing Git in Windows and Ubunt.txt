@@ -1,0 +1,30 @@
+Installing Git in Windows and Ubuntu
+1. Installing Git on Windows
+Steps:
+1. Download Git for Windows:
+• Visit the official website: https://git-scm.com
+• Click on "Download for Windows".
+2. Run the Installer:
+• Double-click the downloaded .exe file.
+• Follow the setup instructions. Default settings are recommended for
+beginners.
+3. Verify Installation:
+• Open Command Prompt or Git Bash.
+• Type:
+$git --version
+→If installed correctly, it will show the Git version.
+2. Installing Git on Ubuntu
+Steps:
+1. Update the Package Index:
+$sudo apt update
+2. Install Git:
+$sudo apt install git
+3. Verify Installation:
+$git --version
+→You will see output like git version 2.xx.x.
+Configure Git (for both systems)
+After installing Git, set your name and email (used for commits):
+$git config --global user.name "Your Name"
+$git config --global user.email "your.email@example.com"
+To verify configuration:
+$git config --list
